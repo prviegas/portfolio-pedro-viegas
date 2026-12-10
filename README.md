@@ -1,5 +1,7 @@
 # Portfólio Pedro Viegas
 
+**Site:** https://pedroviegas.dev · Portfolio of Pedro Viegas, senior software engineer. Design and original site by [@oinathaliagoncalves](https://github.com/oinathaliagoncalves).
+
 Branding e site portfólio bilíngue criados para **Pedro Viegas**, engenheiro de software full stack, como projeto de extensão do curso [seu curso] da UNIASSELVI (projeto "Design e desenvolvimento local", novembro de 2026).
 
 🔗 **Site:** https://oinathaliagoncalves.github.io/portfolio-pedro-viegas

@@ -1,10 +1,23 @@
 <!doctype html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pedro Viegas – Engenheiro de software full stack</title>
-<meta name="description" content="Portfólio de Pedro Viegas, engenheiro de software sênior full stack. React, TypeScript e Go.">
+<title>Pedro Viegas – Senior software engineer, front end and full stack</title>
+<meta name="description" content="Portfolio of Pedro Viegas, senior software engineer (front end and full stack) with 10 years of experience. React, TypeScript and Go.">
+<link rel="canonical" href="https://pedroviegas.dev/">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://pedroviegas.dev/">
+<meta property="og:site_name" content="Pedro Viegas">
+<meta property="og:title" content="Pedro Viegas – Senior software engineer, front end and full stack">
+<meta property="og:description" content="Portfolio of Pedro Viegas, senior software engineer (front end and full stack) with 10 years of experience. React, TypeScript and Go.">
+<meta property="og:image" content="https://pedroviegas.dev/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pedro Viegas, senior software engineer">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -20,6 +33,7 @@
       <a href="#sobre" data-t="navSobre">Sobre</a>
       <a href="#skills">Skills</a>
       <a href="#projetos" data-t="navProjetos">Projetos</a>
+      <a href="#experiencia" data-t="navExp">Experiência</a>
       <a href="#contato" data-t="navContato">Contato</a>
       <button class="lang-btn" type="button" id="lang-btn" aria-label="Switch to English">EN</button>
     </div>
@@ -33,11 +47,10 @@
     <div class="hero-actions">
       <a class="btn bg-amber" href="#projetos"><span data-t="verProjetos">Ver projetos</span>
         <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+      <a class="btn bg-pink" href="#experiencia"><span data-t="verExp">Experiências</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8h18v12H3zM8 8V5h8v3M3 13h18"/></svg></a>
       <a class="btn bg-mint" href="#contato"><span data-t="digaOla">Diga olá</span>
         <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></a>
-    </div>
-    <div class="dots-frame">
-      <canvas id="dots" role="img" data-t-aria="dotsAria"></canvas>
     </div>
   </section>
 
@@ -50,7 +63,7 @@
       <p data-t="sobre1"></p>
       <p data-t="sobre2"></p>
       <div>
-        <a class="btn small bg-pink" href="assets/pedro-viegas-cv-fullstack.pdf" download><span data-t="cv">Baixar currículo</span>
+        <a class="btn small bg-pink" id="cv-link" href="assets/pedro-viegas-cv-pt.pdf" download><span data-t="cv">Baixar currículo</span>
           <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg></a>
       </div>
     </div>
@@ -71,12 +84,23 @@
     <div class="folder" id="folder"></div>
   </section>
 
+  <section id="experiencia" class="wrap split">
+    <div class="label">
+      <p class="kicker" style="color: var(--pink)" data-t="kExp">04 / EXPERIÊNCIA</p>
+      <h2 class="section-title"><img class="pixel" data-title="exp" src="assets/titles/experiencia.svg" alt="Experiência" style="width: 358px"></h2>
+    </div>
+    <ol class="body timeline" id="timeline"></ol>
+  </section>
+
   <section id="contato" class="wrap" style="padding-bottom: 96px">
-    <p class="kicker" style="color: var(--pink)" data-t="kContato">04 / CONTATO</p>
+    <p class="kicker" style="color: var(--mint)" data-t="kContato">05 / CONTATO</p>
     <h2 class="section-title"><img class="pixel" data-title="contato" src="assets/titles/conversar.svg" alt="Vamos conversar?" style="width: 524px"></h2>
     <p class="contact-text" data-t="contatoText"></p>
     <div class="contacts" id="contacts"></div>
   </section>
+  <div class="dots-frame">
+    <canvas id="dots" role="img" data-t-aria="dotsAria"></canvas>
+  </div>
 </main>
 
 <footer>© 2026 Pedro Viegas</footer>

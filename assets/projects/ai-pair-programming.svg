@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="840" viewBox="0 0 640 840">
+  <rect width="640" height="840" fill="#1b171f"/>
+  <g font-family="'JetBrains Mono', Consolas, monospace">
+    <!-- terminal window -->
+    <rect x="48" y="96" width="544" height="648" rx="24" fill="#111111" stroke="#0b090d" stroke-width="3"/>
+    <path d="M48 120a24 24 0 0 1 24-24h496a24 24 0 0 1 24 24v36H48z" fill="#241f2a"/>
+    <circle cx="84" cy="126" r="9" fill="#ff0080"/>
+    <circle cx="114" cy="126" r="9" fill="#ffc83a"/>
+    <circle cx="144" cy="126" r="9" fill="#2ee6a6"/>
+    <text x="80" y="214" fill="#ff0080" font-size="22" font-weight="700">&gt; claude</text>
+    <text x="80" y="262" fill="#cfc6d6" font-size="20">plan → code → review</text>
+    <rect x="80" y="296" width="330" height="12" rx="6" fill="#4a4252"/>
+    <rect x="80" y="324" width="420" height="12" rx="6" fill="#4a4252"/>
+    <rect x="80" y="352" width="280" height="12" rx="6" fill="#4a4252"/>
+    <text x="80" y="430" fill="#ffc83a" font-size="22" font-weight="700">&gt; npm test</text>
+    <text x="80" y="478" fill="#2ee6a6" font-size="22">✓ unit</text>
+    <text x="80" y="516" fill="#2ee6a6" font-size="22">✓ integration (PostgreSQL)</text>
+    <text x="80" y="554" fill="#2ee6a6" font-size="22">✓ docker build</text>
+    <text x="80" y="632" fill="#f3ede4" font-size="26" font-weight="700">130+ tests passed</text>
+    <rect x="80" y="664" width="16" height="30" fill="#f3ede4"/>
+  </g>
+</svg>
